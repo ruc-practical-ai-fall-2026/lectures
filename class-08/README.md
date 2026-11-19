@@ -1,6 +1,6 @@
-# Fall 2026 - Class 08
+# Fall 2026 - Class 09
 
-In this class we review explainability in detail.
+In this class we review adversarial AI techniques.
 
 ## Display of Presentations
 
